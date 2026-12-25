@@ -1,7 +1,7 @@
 # 高速公路应急车道违章检测系统 - 依赖
 # 核心
 opencv-python>=5.1.0.95
-numpy>=1.24.0
+numpy>=2.2.6
 ultralytics>=8.4.253
 
 # GPU加速 (NVIDIA CUDA)
