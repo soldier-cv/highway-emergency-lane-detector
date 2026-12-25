@@ -6,7 +6,7 @@ ultralytics>=8.0.0
 
 # GPU加速 (NVIDIA CUDA)
 torch>=2.0.0
-onnxruntime-gpu>=1.17.0
+onnxruntime-gpu>=1.24.1
 
 # GPU加速 (Intel OpenVINO, 备选)
 openvino>=2024.0.0
