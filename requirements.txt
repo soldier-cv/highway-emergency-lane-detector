@@ -2,7 +2,7 @@
 # 核心
 opencv-python>=5.1.0.95
 numpy>=2.2.6
-ultralytics>=8.4.253
+ultralytics>=8.4.255
 
 # GPU加速 (NVIDIA CUDA)
 torch>=2.14.1
